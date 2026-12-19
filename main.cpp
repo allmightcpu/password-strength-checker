@@ -4,7 +4,6 @@
 #include <cstddef>
 using namespace std;
 
-// الدالة المستقلة لتصنيف قوة كلمة المرور
 string getStrength(int score) {
     if (score <= 3) {
         return "Weak";
